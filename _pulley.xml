@@ -1,0 +1,1851 @@
+<?xml version="1.0" encoding="utf-8"?>
+<geogebra format="5.0" version="5.0.620.0" app="classic" platform="w" id="de89d9e5-8374-4c33-a8c9-e6cbc668886e"  xsi:noNamespaceSchemaLocation="http://www.geogebra.org/apps/xsd/ggb.xsd" xmlns="" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" >
+<gui>
+	<window width="1274" height="623" />
+	<perspectives>
+<perspective id="tmp">
+	<panes>
+		<pane location="" divider="0.15698587127158556" orientation="1" />
+	</panes>
+	<views>
+		<view id="4097" visible="false" inframe="false" stylebar="true" location="1,1,1" size="400" window="542,119,804,780" />
+		<view id="512" toolbar="0 | 1 501 5 19 , 67 | 2 15 45 18 , 7 37 | 514 3 9 , 13 44 , 47 | 16 | 551 550 11 , 22 , 23 , 55 56 57 , 12 | 69 | 510 511 , 512 513 | 533 531 , 534 532 , 522 523 , 537 536 , 535 | 521 520 | 36 , 38 49 560 | 571 30 29 570 31 33 | 17 | 540 40 41 42 , 27 28 35 , 6 , 502" visible="false" inframe="false" stylebar="false" location="1,1,1" size="500" window="100,100,600,400" />
+		<view id="4" toolbar="0 59 || 2020 , 2021 , 2022 , 66 || 2001 , 2003 , 2002 , 2004 , 2005 || 2040 , 2041 , 2042 , 2044 , 2043" visible="false" inframe="false" stylebar="false" location="1,1" size="300" window="100,100,600,400" />
+		<view id="8" toolbar="1001 | 1002 | 1003  || 1005 | 1004 || 1006 | 1007 | 1010 | 1011 || 1008 1009 || 6" visible="false" inframe="false" stylebar="false" location="1,3" size="300" window="100,100,600,400" />
+		<view id="1" visible="true" inframe="false" stylebar="true" location="1" size="1274" window="100,100,600,400" />
+		<view id="2" visible="false" inframe="false" stylebar="false" location="3" size="200" tab="ALGEBRA" window="100,100,250,400" />
+		<view id="16" visible="false" inframe="false" stylebar="false" location="1" size="150" window="50,50,500,500" />
+		<view id="32" visible="false" inframe="false" stylebar="true" location="1" size="150" window="50,50,500,500" />
+		<view id="64" toolbar="0" visible="false" inframe="false" stylebar="true" location="1" size="150" window="50,50,500,500" />
+		<view id="128" visible="false" inframe="false" stylebar="false" location="1" size="480" window="50,50,500,500" />
+		<view id="70" toolbar="0 || 2020 || 2021 || 2022" visible="false" inframe="false" stylebar="true" location="1" size="150" window="50,50,500,500" />
+	</views>
+	<toolbar show="true" items="0 39 59 | 1 501 67 , 5 19 , 72 | 2 15 45 , 18 65 , 7 37 | 4 3 8 9 , 13 44 , 58 , 47 | 16 51 64 , 70 | 10 34 53 11 , 24  20 22 , 21 23 | 55 56 57 , 12 | 36 46 , 38 49 50 , 71 | 30 29 54 32 31 33 | 17 26 62 73 , 14 66 68 | 25 52 60 61 | 40 41 42 , 27 28 35 , 6" position="1" help="false" />
+	<input show="true" cmd="true" top="false" />
+	<dockBar show="false" east="false" />
+</perspective>
+	</perspectives>
+	<labelingStyle  val="3"/>
+	<font  size="16"/>
+</gui>
+<euclidianView>
+	<viewNumber viewNo="1"/>
+	<size  width="1274" height="527"/>
+	<coordSystem xZero="128.17841192019344" yZero="467.5048780100569" scale="56.503125000000146" yscale="56.50312499999999"/>
+	<evSettings axes="false" grid="false" gridIsBold="false" pointCapturing="3" rightAngleStyle="1" checkboxSize="26" gridType="0"/>
+	<bgColor r="255" g="255" b="255"/>
+	<axesColor r="0" g="0" b="0"/>
+	<gridColor r="192" g="192" b="192"/>
+	<lineStyle axes="1" grid="10"/>
+	<axis id="0" show="false" label="" unitLabel="" tickStyle="1" showNumbers="true"/>
+	<axis id="1" show="false" label="" unitLabel="" tickStyle="1" showNumbers="true"/>
+</euclidianView>
+<kernel>
+	<continuous val="false"/>
+	<usePathAndRegionParameters val="true"/>
+	<decimals val="2"/>
+	<angleUnit val="degree"/>
+	<algebraStyle val="0" spreadsheet="0"/>
+	<coordStyle val="0"/>
+</kernel>
+<tableview min="-2" max="2" step="1"/>
+<scripting blocked="false" disabled="false"/>
+<construction title="Inclined Plane with Friction, Two Masses, and a Pulley" author="T. Walsh" date="13 November 2013">
+<element type="numeric" label="mu">
+	<value val="0.37" random="true"/>
+	<show object="true" label="true"/>
+	<objColor r="0" g="0" b="0" alpha="0.1"/>
+	<layer val="0"/>
+	<labelOffset x="-7" y="1"/>
+	<labelMode val="2"/>
+	<slider min="0" max="1" absoluteScreenLocation="true" width="200" x="598" y="435" fixed="true" horizontal="true" showAlgebra="false"/>
+	<lineStyle thickness="13" type="0" typeHidden="1"/>
+	<animation step="0.01" speed="1" type="0" playing="false"/>
+	<ggbscript onUpdate="StartAnimation[t,false]&#xa;t=0"/>
+</element>
+<element type="angle" label="α">
+	<angleStyle val="0"/>
+	<value val="0.3490658503988659"/>
+	<slider min="0°" max="90°" width="3" x="1.0809425585684034" y="-0.6991626255037247" fixed="true" horizontal="true" showAlgebra="false"/>
+	<show object="true" label="true" ev="4"/>
+	<objColor r="96" g="96" b="96" alpha="0.1"/>
+	<layer val="0"/>
+	<labelMode val="1"/>
+	<decoration type="1"/>
+	<lineStyle thickness="13" type="0" typeHidden="2"/>
+	<arcSize val="30"/>
+	<animation step="0.1°" speed="1" type="0" playing="false"/>
+	<ggbscript onUpdate="t=0"/>
+</element>
+<element type="numeric" label="m_1">
+	<value val="7.5"/>
+	<show object="true" label="false"/>
+	<objColor r="204" g="0" b="0" alpha="0.1"/>
+	<layer val="0"/>
+	<labelMode val="1"/>
+	<slider min="1" max="10" absoluteScreenLocation="true" width="200" x="598" y="374" fixed="true" horizontal="true" showAlgebra="false"/>
+	<lineStyle thickness="13" type="0" typeHidden="1"/>
+	<animation step="0.1" speed="1" type="0" playing="false"/>
+	<ggbscript onUpdate="t=0"/>
+</element>
+<element type="numeric" label="m_2">
+	<value val="10"/>
+	<show object="true" label="false"/>
+	<objColor r="0" g="0" b="204" alpha="0.1"/>
+	<layer val="0"/>
+	<labelOffset x="27" y="2"/>
+	<labelMode val="1"/>
+	<slider min="1" max="10" absoluteScreenLocation="true" width="200" x="251" y="21" fixed="true" horizontal="true" showAlgebra="false"/>
+	<lineStyle thickness="13" type="0" typeHidden="1"/>
+	<animation step="0.1" speed="1" type="0" playing="false"/>
+	<ggbscript onUpdate="t=0"/>
+</element>
+<expression label="fk" exp="(((mu * m_2) * 9.8) * cos(α))" />
+<element type="numeric" label="fk">
+	<value val="34.073254429697045"/>
+	<objColor r="0" g="0" b="0" alpha="0.1"/>
+</element>
+<command name="If">
+	<input a0="abs((m_1 * 9.8) - ((m_2 * 9.8) * sin(α))) &lt; fk" a1="0" a2="If[(m_1 * 9.8) &gt; ((m_2 * 9.8) * sin(α)), ((m_1 * 9.8) - ((m_2 * 9.8) * sin(α)) - fk) / (m_1 + m_2), ((m_1 * 9.8) - ((m_2 * 9.8) * sin(α)) + fk) / (m_1 + m_2)]"/>
+	<output a0="a"/>
+</command>
+<element type="numeric" label="a">
+	<value val="0.3376440871078525"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+</element>
+<element type="numeric" label="t">
+	<value val="0"/>
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="0" alpha="0.1"/>
+	<layer val="0"/>
+	<labelMode val="1"/>
+	<slider min="0" max="4" absoluteScreenLocation="true" width="100" x="672" y="544" fixed="true" horizontal="true" showAlgebra="false"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<animation step="0.001" speed="1" type="3" playing="false"/>
+	<ggbscript onUpdate="If[(y(F)&lt;0.08)∨(x(F1)&lt;0.08),StartAnimation[t,false]]"/>
+</element>
+<expression label="dx" exp="((0.5 * a) * t^(2))" />
+<element type="numeric" label="dx">
+	<value val="0"/>
+	<objColor r="0" g="0" b="0" alpha="0.1"/>
+</element>
+<element type="point" label="A">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="1" speed="1" type="1" playing="false"/>
+	<selectionAllowed val="false"/>
+	<coords x="5" y="5" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<element type="point" label="E">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="1" speed="1" type="1" playing="false"/>
+	<selectionAllowed val="false"/>
+	<coords x="6" y="4.7" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="E" a1="α" a2="A"/>
+	<output a0="E&apos;"/>
+</command>
+<element type="point" label="E&apos;">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.042298663783609" y="5.0601123570898965" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Circle">
+	<input a0="E" a1="0.5"/>
+	<output a0="f"/>
+</command>
+<element type="conic" label="f">
+	<show object="false" label="false"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<eigenvectors  x0="1" y0="0" z0="1.0" x1="0" y1="1" z1="1.0"/>
+	<matrix A0="1" A1="1" A2="57.84" A3="0" A4="-6" A5="-4.7"/>
+	<eqnStyle style="specific"/>
+</element>
+<command name="Rotate">
+	<input a0="f" a1="α" a2="A"/>
+	<output a0="f&apos;"/>
+</command>
+<element type="conic" label="f&apos;">
+	<show object="true" label="false"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<eigenvectors  x0="0.9396926207859084" y0="0.3420201433256687" z0="1.0" x1="-0.3420201433256687" y1="0.9396926207859084" z1="1.0"/>
+	<matrix A0="1" A1="1" A2="61.864110208735056" A3="0" A4="-6.042298663783609" A5="-5.0601123570898965"/>
+	<eqnStyle style="specific"/>
+</element>
+<command name="Point">
+	<input a0="f&apos;"/>
+	<output a0="Q"/>
+</command>
+<element type="point" label="Q">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="0.1" speed="1" type="1" playing="false"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.497547258185024" y="5.266869986442566" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="Q" a1="(-α)" a2="E&apos;"/>
+	<output a0="Q&apos;"/>
+</command>
+<element type="point" label="Q&apos;">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.540807682590652" y="5.098696786177807" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<expression label="R" exp="(x(Q&apos;), 3 - dx)" type="point" />
+<element type="point" label="R">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.540807682590652" y="3" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<expression label="H" exp="(x(R) + m_1^(0.5) / 8, y(R))" type="point" />
+<element type="point" label="H">
+	<show object="true" label="true"/>
+	<objColor r="204" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelOffset x="2" y="10"/>
+	<labelMode val="3"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.8831342810313805" y="3" z="1"/>
+	<pointSize val="0"/>
+	<pointStyle val="0"/>
+	<caption val="m_1"/>
+</element>
+<element type="point" label="P">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="0.1" speed="1" type="1" playing="false"/>
+	<selectionAllowed val="false"/>
+	<coords x="6" y="5.2" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<element type="point" label="B">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="1" speed="1" type="1" playing="false"/>
+	<selectionAllowed val="false"/>
+	<coords x="0" y="5" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="P" a1="α" a2="A"/>
+	<output a0="P&apos;"/>
+</command>
+<element type="point" label="P&apos;">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="5.8712885921207745" y="5.529958667482851" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="B" a1="α" a2="A"/>
+	<output a0="B&apos;"/>
+</command>
+<element type="point" label="B&apos;">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="0.3015368960704574" y="3.2898992833716565" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Segment">
+	<input a0="A" a1="B&apos;"/>
+	<output a0="b"/>
+</command>
+<element type="segment" label="b">
+	<show object="false" label="false"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="1.7101007166283435" y="-4.698463103929543" z="14.941811936505994"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<command name="Line">
+	<input a0="P&apos;" a1="b"/>
+	<output a0="l"/>
+</command>
+<element type="line" label="l">
+	<show object="false" label="false"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="1.7101007166283435" y="-4.698463103929543" z="15.941811936505998"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<eqnStyle style="implicit"/>
+</element>
+<expression label="G1" exp="(2.5 + dx, 5)" type="point" />
+<element type="point" label="G1">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="2.5" y="5" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="G1" a1="α" a2="A"/>
+	<output a0="G1&apos;"/>
+</command>
+<element type="point" label="G1&apos;">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="2.6507684480352287" y="4.1449496416858285" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<expression label="F1" exp="(x(G1) - m_2^(0.5) / 4, y(G1))" type="point" />
+<element type="point" label="F1">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="204" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="1.709430584957905" y="5" z="1"/>
+	<pointSize val="1"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="F1" a1="α" a2="A"/>
+	<output a0="F1&apos;"/>
+</command>
+<element type="point" label="F1&apos;">
+	<show object="false" label="true"/>
+	<objColor r="68" g="68" b="68" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="1.9078762025011402" y="3.8745589770442406" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<expression label="I1" exp="(x(G1) - m_2^(0.5) / 4, y(G1) + m_2^(0.5) / 4)" type="point" />
+<element type="point" label="I1">
+	<show object="false" label="true"/>
+	<objColor r="68" g="68" b="68" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="1.709430584957905" y="5.7905694150420945" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="I1" a1="α" a2="A"/>
+	<output a0="I1&apos;"/>
+</command>
+<element type="point" label="I1&apos;">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="204" alpha="0"/>
+	<layer val="0"/>
+	<labelOffset x="-37" y="7"/>
+	<labelMode val="3"/>
+	<selectionAllowed val="false"/>
+	<coords x="1.6374855378595532" y="4.617451222578329" z="1"/>
+	<pointSize val="0"/>
+	<pointStyle val="0"/>
+	<caption val="m_2"/>
+</element>
+<expression label="H1" exp="(x(G1), y(G1) + m_2^(0.5) / 4)" type="point" />
+<element type="point" label="H1">
+	<show object="false" label="true"/>
+	<objColor r="68" g="68" b="68" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="2.5" y="5.7905694150420945" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="H1" a1="α" a2="A"/>
+	<output a0="H1&apos;"/>
+</command>
+<element type="point" label="H1&apos;">
+	<show object="false" label="true"/>
+	<objColor r="68" g="68" b="68" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="2.3803777833936417" y="4.887841887219917" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Polygon">
+	<input a0="I1&apos;" a1="H1&apos;" a2="G1&apos;" a3="F1&apos;"/>
+	<output a0="poly2&apos;" a1="i1&apos;" a2="h1&apos;" a3="g1&apos;" a4="f1&apos;"/>
+</command>
+<element type="polygon" label="poly2&apos;">
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<show object="true" label="false"/>
+	<objColor r="0" g="0" b="204" alpha="0.1"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+</element>
+<element type="segment" label="i1&apos;">
+	<show object="true" label="false"/>
+	<objColor r="0" g="0" b="204" alpha="0.1"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<auxiliary val="false"/>
+	<coords x="-0.2703906646415879" y="0.7428922455340885" z="-2.987507904462504"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<element type="segment" label="h1&apos;">
+	<show object="true" label="false"/>
+	<objColor r="0" g="0" b="204" alpha="0.1"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<auxiliary val="false"/>
+	<coords x="0.7428922455340885" y="0.270390664641587" z="-3.0899910132731403"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<element type="segment" label="g1&apos;">
+	<show object="true" label="false"/>
+	<objColor r="0" g="0" b="204" alpha="0.1"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<auxiliary val="false"/>
+	<coords x="0.2703906646415879" y="-0.7428922455340885" z="2.362507904462505"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<element type="segment" label="f1&apos;">
+	<show object="true" label="false"/>
+	<objColor r="0" g="0" b="204" alpha="0.1"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<auxiliary val="false"/>
+	<coords x="-0.7428922455340885" y="-0.270390664641587" z="2.4649910132731403"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<command name="Point">
+	<input a0="xAxis"/>
+	<output a0="C"/>
+</command>
+<element type="point" label="C">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="1" speed="1" type="1" playing="false"/>
+	<selectionAllowed val="false"/>
+	<coords x="5" y="0" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Angle">
+	<input a0="B" a1="A" a2="B&apos;"/>
+	<output a0="β"/>
+</command>
+<element type="angle" label="β">
+	<angleStyle val="0"/>
+	<value val="0.34906585039886584"/>
+	<show object="false" label="true"/>
+	<objColor r="0" g="100" b="0" alpha="0.1"/>
+	<layer val="0"/>
+	<labelMode val="1"/>
+	<lineStyle thickness="2" type="0" typeHidden="2"/>
+	<arcSize val="30"/>
+</element>
+<expression label="D" exp="(x(B&apos;), 0)" type="point" />
+<element type="point" label="D">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="0.3015368960704574" y="0" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Segment">
+	<input a0="B&apos;" a1="D"/>
+	<output a0="c"/>
+</command>
+<element type="segment" label="c">
+	<show object="false" label="false"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="3.2898992833716565" y="0" z="-0.9920260182923115"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<command name="Segment">
+	<input a0="D" a1="C"/>
+	<output a0="d"/>
+</command>
+<element type="segment" label="d">
+	<show object="true" label="false"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="0" y="4.698463103929543" z="0"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<command name="Line">
+	<input a0="B&apos;" a1="A"/>
+	<output a0="e"/>
+</command>
+<element type="line" label="e">
+	<show object="false" label="false"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="-1.7101007166283435" y="4.698463103929543" z="-14.941811936505994"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<eqnStyle style="implicit"/>
+</element>
+<expression label="G" exp="(x(H), y(R) - m_1^(0.5) / 4)" type="point" />
+<element type="point" label="G">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.8831342810313805" y="2.3153468031185422" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<expression label="F" exp="(x(G) - m_1^(0.5) / 4, y(G))" type="point" />
+<element type="point" label="F">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.198481084149923" y="2.3153468031185422" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<expression label="I" exp="(x(R) - m_1^(0.5) / 8, y(R))" type="point" />
+<element type="point" label="I">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.198481084149923" y="3" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Polygon">
+	<input a0="G" a1="H" a2="I" a3="F"/>
+	<output a0="poly1" a1="g" a2="h" a3="i" a4="f_1"/>
+</command>
+<element type="polygon" label="poly1">
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<show object="true" label="false"/>
+	<objColor r="204" g="0" b="0" alpha="0.1"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+</element>
+<element type="segment" label="g">
+	<show object="true" label="false"/>
+	<objColor r="204" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<auxiliary val="false"/>
+	<coords x="-0.6846531968814578" y="0" z="4.712559890072487"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<element type="segment" label="h">
+	<show object="true" label="false"/>
+	<objColor r="204" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<auxiliary val="false"/>
+	<coords x="0" y="-0.6846531968814578" z="2.0539595906443715"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<element type="segment" label="i">
+	<show object="true" label="false"/>
+	<objColor r="204" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<auxiliary val="false"/>
+	<coords x="0.6846531968814578" y="0" z="-4.243809890072489"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<element type="segment" label="f_1">
+	<show object="true" label="false"/>
+	<objColor r="204" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<auxiliary val="false"/>
+	<coords x="0" y="0.6846531968814578" z="-1.5852095906443733"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<command name="Polygon">
+	<input a0="I1" a1="H1" a2="G1" a3="F1"/>
+	<output a0="poly2" a1="i1" a2="h1" a3="g1" a4="f1"/>
+</command>
+<element type="polygon" label="poly2">
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<show object="false" label="false"/>
+	<objColor r="153" g="51" b="0" alpha="0.1"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+</element>
+<element type="segment" label="i1">
+	<show object="false" label="false"/>
+	<objColor r="153" g="51" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<auxiliary val="false"/>
+	<coords x="0" y="0.790569415042095" z="-4.5778470752104745"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<element type="segment" label="h1">
+	<show object="false" label="false"/>
+	<objColor r="153" g="51" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<auxiliary val="false"/>
+	<coords x="0.7905694150420945" y="0" z="-1.9764235376052355"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<element type="segment" label="g1">
+	<show object="false" label="false"/>
+	<objColor r="153" g="51" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<auxiliary val="false"/>
+	<coords x="0" y="-0.790569415042095" z="3.9528470752104745"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<element type="segment" label="f1">
+	<show object="false" label="false"/>
+	<objColor r="153" g="51" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<auxiliary val="false"/>
+	<coords x="-0.7905694150420945" y="0" z="1.3514235376052355"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<command name="Point">
+	<input a0="f"/>
+	<output a0="J"/>
+</command>
+<element type="point" label="J">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="0.1" speed="1" type="1" playing="false"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.5" y="4.7" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<expression label="K" exp="(x(J), 3)" type="point" />
+<element type="point" label="K">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.5" y="3" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Intersect">
+	<input a0="l" a1="h1&apos;"/>
+	<output a0="O"/>
+</command>
+<element type="point" label="O">
+	<show object="false" label="true"/>
+	<objColor r="68" g="68" b="68" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="10.20769164223467" y="17.127244313566614" z="3.9528470752104736"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Segment">
+	<input a0="O" a1="P&apos;"/>
+	<output a0="m"/>
+</command>
+<element type="segment" label="m">
+	<show object="true" label="false" ev="4"/>
+	<condition showObject="b_1 ≟ false"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="-1.1970705016398417" y="3.28892417275068" z="-11.159268355554193"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<command name="Segment">
+	<input a0="Q&apos;" a1="R"/>
+	<output a0="j"/>
+</command>
+<element type="segment" label="j">
+	<show object="false" label="false"/>
+	<condition showObject="b_1 ≟ false"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="2.0986967861778068" y="0" z="-13.727172062460113"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<command name="Polygon">
+	<input a0="B&apos;" a1="A" a2="C" a3="D"/>
+	<output a0="poly3" a1="b&apos;" a2="a_1" a3="c_1" a4="d_1"/>
+</command>
+<element type="polygon" label="poly3">
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<show object="true" label="false"/>
+	<condition showObject="α ≠ 90°"/>
+	<objColor r="96" g="96" b="96" alpha="0.1"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+</element>
+<element type="segment" label="b&apos;">
+	<show object="false" label="false"/>
+	<condition showObject="α ≠ 90°"/>
+	<objColor r="96" g="96" b="96" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<auxiliary val="false"/>
+	<coords x="-1.7101007166283435" y="4.698463103929543" z="-14.941811936505994"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<element type="segment" label="a_1">
+	<show object="true" label="false"/>
+	<condition showObject="α ≠ 90°"/>
+	<objColor r="96" g="96" b="96" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<auxiliary val="false"/>
+	<coords x="5" y="0" z="-25"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<element type="segment" label="c_1">
+	<show object="true" label="false"/>
+	<condition showObject="α ≠ 90°"/>
+	<objColor r="96" g="96" b="96" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<auxiliary val="false"/>
+	<coords x="0" y="-4.698463103929543" z="0"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<element type="segment" label="d_1">
+	<show object="true" label="false"/>
+	<condition showObject="α ≠ 90°"/>
+	<objColor r="96" g="96" b="96" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<auxiliary val="false"/>
+	<coords x="-3.2898992833716565" y="0" z="0.9920260182923115"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<expression label="mi" exp="(m * i)" />
+<element type="numeric" label="mi">
+	<value val="2.396286189085103"/>
+	<objColor r="0" g="0" b="0" alpha="0.1"/>
+	<auxiliary val="true"/>
+</element>
+<expression label="tension" exp="(m_1 * 9.8) - (m_1 * a)" />
+<element type="numeric" label="tension">
+	<value val="70.96766934669111"/>
+	<objColor r="0" g="0" b="0" alpha="0.1"/>
+</element>
+<expression label="v" exp="(a * t)" />
+<element type="numeric" label="v">
+	<value val="0"/>
+	<objColor r="0" g="0" b="0" alpha="0.1"/>
+</element>
+<element type="point" label="L">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="0.1" speed="1" type="1" playing="false"/>
+	<selectionAllowed val="false"/>
+	<coords x="6" y="0" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<element type="point" label="M">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="1" speed="1" type="1" playing="false"/>
+	<selectionAllowed val="false"/>
+	<coords x="7" y="0" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Line">
+	<input a0="L" a1="M"/>
+	<output a0="k"/>
+</command>
+<element type="line" label="k">
+	<show object="true" label="false"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="0" y="1" z="0"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<eqnStyle style="implicit"/>
+</element>
+<element type="button" label="button1">
+	<show object="true" label="true"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelOffset x="381" y="520"/>
+	<labelMode val="0"/>
+	<fixed val="true"/>
+	<auxiliary val="true"/>
+	<ggbscript val="b_1=false&#xa;StartAnimation[t,true]&#xa;"/>
+	<font serif="false" sizeM="1.4" size="7" style="0"/>
+	<caption val="Run"/>
+</element>
+<element type="button" label="button2">
+	<show object="true" label="true"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelOffset x="459" y="520"/>
+	<labelMode val="0"/>
+	<fixed val="true"/>
+	<auxiliary val="true"/>
+	<ggbscript val="StartAnimation[t,false]"/>
+	<font serif="false" sizeM="1.4" size="7" style="0"/>
+	<caption val="Pause"/>
+</element>
+<element type="button" label="button3">
+	<show object="true" label="true"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelOffset x="557" y="520"/>
+	<labelMode val="0"/>
+	<fixed val="true"/>
+	<auxiliary val="true"/>
+	<ggbscript val="t=0&#xa;StartAnimation[t,false]"/>
+	<font serif="false" sizeM="1.4" size="7" style="0"/>
+	<caption val="Reset"/>
+</element>
+<command name="Point">
+	<input a0="f&apos;"/>
+	<output a0="N"/>
+</command>
+<element type="point" label="N">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="0.1" speed="1" type="1" playing="false"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.512791483740686" y="5.229335601264087" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Point">
+	<input a0="f&apos;"/>
+	<output a0="S"/>
+</command>
+<element type="point" label="S">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="1" speed="1" type="1" playing="false"/>
+	<selectionAllowed val="false"/>
+	<coords x="5.5731204999797725" y="4.887277607662416" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Point">
+	<input a0="f&apos;"/>
+	<output a0="T"/>
+</command>
+<element type="point" label="T">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="0.1" speed="1" type="1" playing="false"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.450889371204662" y="4.771922083469908" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Point">
+	<input a0="f&apos;"/>
+	<output a0="U"/>
+</command>
+<element type="point" label="U">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="0.1" speed="1" type="1" playing="false"/>
+	<selectionAllowed val="false"/>
+	<coords x="5.628487546513147" y="5.34075511795034" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Point">
+	<input a0="f&apos;"/>
+	<output a0="V"/>
+</command>
+<element type="point" label="V">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="0.1" speed="1" type="1" playing="false"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.09821811593232" y="5.556975532291468" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Point">
+	<input a0="f&apos;"/>
+	<output a0="W"/>
+</command>
+<element type="point" label="W">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="1" speed="1" type="1" playing="false"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.004821083972268" y="4.561518904453899" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="S" a1="(-((a * t^(2))))" a2="E&apos;"/>
+	<output a0="S&apos;"/>
+</command>
+<element type="point" label="S&apos;">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="5.5731204999797725" y="4.887277607662416" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="N" a1="(-((a * t^(2))))" a2="E&apos;"/>
+	<output a0="N&apos;"/>
+</command>
+<element type="point" label="N&apos;">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.512791483740686" y="5.229335601264087" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="W" a1="(-((a * t^(2))))" a2="E&apos;"/>
+	<output a0="W&apos;"/>
+</command>
+<element type="point" label="W&apos;">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.004821083972268" y="4.561518904453899" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="V" a1="(-((a * t^(2))))" a2="E&apos;"/>
+	<output a0="V&apos;"/>
+</command>
+<element type="point" label="V&apos;">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.09821811593232" y="5.556975532291468" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="U" a1="(-((a * t^(2))))" a2="E&apos;"/>
+	<output a0="U&apos;"/>
+</command>
+<element type="point" label="U&apos;">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="5.628487546513147" y="5.34075511795034" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="T" a1="(-((a * t^(2))))" a2="E&apos;"/>
+	<output a0="T&apos;"/>
+</command>
+<element type="point" label="T&apos;">
+	<show object="false" label="true"/>
+	<objColor r="125" g="125" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="6.450889371204662" y="4.771922083469908" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Segment">
+	<input a0="V&apos;" a1="W&apos;"/>
+	<output a0="n"/>
+</command>
+<element type="segment" label="n">
+	<show object="true" label="false" ev="4"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="0.9954566278375694" y="-0.09339703196005189" z="-5.551506620113315"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<command name="Segment">
+	<input a0="U&apos;" a1="T&apos;"/>
+	<output a0="p"/>
+</command>
+<element type="segment" label="p">
+	<show object="true" label="false"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="0.5688330344804315" y="0.8224018246915143" z="-7.593916404851292"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<command name="Segment">
+	<input a0="N&apos;" a1="S&apos;"/>
+	<output a0="q"/>
+</command>
+<element type="segment" label="q">
+	<show object="true" label="false"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="0.34205799360167166" y="-0.9396709837609132" z="2.6861025411813984"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<expression label="Z" exp="(x(B&apos;) + 3, y(B&apos;))" type="point" />
+<element type="point" label="Z">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="3.3015368960704574" y="3.2898992833716565" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Angle">
+	<input a0="Z" a1="B&apos;" a2="A"/>
+	<output a0="Θ"/>
+</command>
+<element type="angle" label="Θ">
+	<angleStyle val="0"/>
+	<value val="0.34906585039886584"/>
+	<show object="true" label="true"/>
+	<condition showObject="Θ ≠ 90°"/>
+	<objColor r="0" g="100" b="0" alpha="0.1"/>
+	<layer val="0"/>
+	<labelOffset x="2" y="35"/>
+	<labelMode val="1"/>
+	<lineStyle thickness="2" type="0" typeHidden="2"/>
+	<arcSize val="50"/>
+	<selectionAllowed val="false"/>
+</element>
+<command name="Segment">
+	<input a0="A" a1="E&apos;"/>
+	<output a0="r"/>
+</command>
+<element type="segment" label="r">
+	<show object="true" label="false"/>
+	<condition showObject="Θ ≠ 90°"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="-0.060112357089896484" y="1.0422986637836091" z="-4.910931533468563"/>
+	<lineStyle thickness="5" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<expression label="text1" exp="&quot;Acceleration = &quot; + a + &quot; m/s²&quot;" />
+<element type="text" label="text1">
+	<show object="true" label="false" ev="8"/>
+	<condition showObject="o"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<startPoint x="7.9163944566402025" y="5.276516450745978" z="1"/>
+</element>
+<expression label="text2" exp="&quot;Tension in String = &quot; + tension + &quot; N&quot;" />
+<element type="text" label="text2">
+	<show object="true" label="false" ev="8"/>
+	<condition showObject="o"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<startPoint x="7.931420752658233" y="4.870806458259126" z="1"/>
+</element>
+<element type="boolean" label="sh">
+	<value val="true"/>
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<checkbox fixed="true"/>
+</element>
+<expression label="C_1" exp="(7.5, 3 - m_1^(0.5) / 4)" type="point" />
+<element type="point" label="C_1">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="7.5" y="2.3153468031185422" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<expression label="h_0" exp="y(C_1)" />
+<element type="numeric" label="h_0">
+	<value val="2.3153468031185422"/>
+	<objColor r="0" g="0" b="0" alpha="0.1"/>
+</element>
+<expression label="text5" exp="&quot;Velocity = &quot; + v + &quot; m/s&quot;" />
+<element type="text" label="text5">
+	<show object="true" label="false" ev="8"/>
+	<condition showObject="o"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<startPoint x="7.922946689388593" y="4.028615170462654" z="1"/>
+</element>
+<expression label="text3" exp="&quot;Time = &quot; + t + &quot; s &quot;" />
+<element type="text" label="text3">
+	<show object="true" label="false" ev="8"/>
+	<condition showObject="o"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<startPoint x="7.931420752658232" y="4.465096465772274" z="1"/>
+</element>
+<element type="boolean" label="o">
+	<value val="false"/>
+	<show object="true" label="true"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelOffset x="564" y="49"/>
+	<labelMode val="0"/>
+	<checkbox fixed="true"/>
+	<caption val="Show Numerical Values"/>
+</element>
+<expression label="A_1" exp="(x(C_1), y(F))" type="point" />
+<element type="point" label="A_1">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="7.5" y="2.3153468031185422" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<element type="point" label="B_1">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="0.1" speed="1" type="1" playing="false"/>
+	<selectionAllowed val="false"/>
+	<coords x="5.812713014115787" y="-1.0044752847912142" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Vector">
+	<input a0="C_1" a1="A_1"/>
+	<output a0="u"/>
+</command>
+<element type="vector" label="u">
+	<show object="true" label="false" ev="4"/>
+	<condition showObject="o"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<coords x="0" y="0" z="0"/>
+	<lineStyle thickness="7" type="0" typeHidden="1"/>
+	<coordStyle style="cartesian"/>
+	<startPoint exp="C_1"/>
+</element>
+<expression label="dh" exp="y(A_1) - y(C_1)" />
+<element type="numeric" label="dh">
+	<value val="0"/>
+	<objColor r="0" g="0" b="0" alpha="0.1"/>
+</element>
+<expression label="text4" exp="&quot;Δh = &quot; + dh + &quot; m&quot;" />
+<element type="text" label="text4">
+	<show object="true" label="false" ev="8"/>
+	<condition showObject="o"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<startPoint x="7.5768001666326885" y="2.508672724224565" z="1"/>
+</element>
+<expression label="text6" exp="&quot;Mass of m_1 = &quot; + m_1 + &quot; kg&quot;" />
+<element type="text" label="text6">
+	<show object="true" label="false" ev="8"/>
+	<objColor r="204" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<startPoint x="9.310834727113527" y="2.3929702448857215" z="1"/>
+</element>
+<expression label="text7" exp="&quot;Mass of m_2 = &quot; + m_2 + &quot; kg&quot;" />
+<element type="text" label="text7">
+	<show object="true" label="false" ev="8"/>
+	<objColor r="0" g="0" b="204" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<startPoint x="3.635402721103018" y="7.393721559686627" z="1"/>
+</element>
+<element type="point" label="D_1">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="0.1" speed="1" type="1" playing="false"/>
+	<coords x="6.503922630945238" y="2.6318883515724236" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="PointIn">
+	<input a0="poly1"/>
+	<output a0="E_1"/>
+</command>
+<element type="point" label="E_1">
+	<show object="true" label="false"/>
+	<objColor r="204" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="0.1" speed="1" type="0" playing="false"/>
+	<coords x="6.530195890944408" y="2.6619409436084864" z="1"/>
+	<pointSize val="1"/>
+	<pointStyle val="0"/>
+</element>
+<command name="PointIn">
+	<input a0="poly2&apos;"/>
+	<output a0="F_1"/>
+</command>
+<element type="point" label="F_1">
+	<show object="true" label="true"/>
+	<objColor r="0" g="0" b="204" alpha="0"/>
+	<layer val="0"/>
+	<labelOffset x="-58" y="-21"/>
+	<labelMode val="3"/>
+	<animation step="0.1" speed="1" type="0" playing="false"/>
+	<coords x="2.145593075023873" y="4.380345838866087" z="1"/>
+	<pointSize val="1"/>
+	<pointStyle val="0"/>
+	<caption val="m_2"/>
+</element>
+<expression label="G_1" exp="(x(E_1), y(E_1) - m_1 / 4)" type="point" />
+<element type="point" label="G_1">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<coords x="6.530195890944408" y="0.7869409436084864" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<expression label="H_1" exp="(x(E_1), y(E_1) + tension / 39.2)" type="point" />
+<element type="point" label="H_1">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<coords x="6.530195890944408" y="4.472340671840403" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Vector">
+	<input a0="E_1" a1="H_1"/>
+	<output a0="w"/>
+</command>
+<element type="vector" label="w">
+	<show object="true" label="true" ev="4"/>
+	<condition showObject="b_1"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelOffset x="14" y="-9"/>
+	<labelMode val="3"/>
+	<coords x="0" y="1.8103997282319164" z="0"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<coordStyle style="cartesian"/>
+	<startPoint exp="E_1"/>
+	<caption val="T"/>
+</element>
+<command name="Vector">
+	<input a0="E_1" a1="G_1"/>
+	<output a0="z"/>
+</command>
+<element type="vector" label="z">
+	<show object="true" label="true" ev="4"/>
+	<condition showObject="b_1"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelOffset x="8" y="39"/>
+	<labelMode val="3"/>
+	<coords x="0" y="-1.875" z="0"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<coordStyle style="cartesian"/>
+	<startPoint exp="E_1"/>
+	<caption val="m_1g"/>
+</element>
+<expression label="I_1" exp="(x(F_1), y(F_1) - m_2 / 4)" type="point" />
+<element type="point" label="I_1">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<coords x="2.145593075023873" y="1.880345838866087" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<expression label="J_1" exp="(x(F_1) + tension / 39.2, y(F_1))" type="point" />
+<element type="point" label="J_1">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<coords x="3.955992803255789" y="4.380345838866087" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="J_1" a1="α" a2="F_1"/>
+	<output a0="J2"/>
+</command>
+<element type="point" label="J2">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<coords x="3.8468123403162187" y="4.9995390133927184" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<expression label="K_1" exp="(x(F_1), y(F_1) + (m_2 * cos(Θ) / 4))" type="point" />
+<element type="point" label="K_1">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<coords x="2.145593075023873" y="6.729577390830858" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="K_1" a1="α" a2="F_1"/>
+	<output a0="K2"/>
+</command>
+<element type="point" label="K2">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<coords x="1.342108562915699" y="6.58790139276481" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Vector">
+	<input a0="F_1" a1="K2"/>
+	<output a0="s"/>
+</command>
+<element type="vector" label="s">
+	<show object="true" label="true" ev="4"/>
+	<condition showObject="b_1 ∧ α &lt; 90°"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelOffset x="-11" y="-48"/>
+	<labelMode val="3"/>
+	<coords x="-0.8034845121081742" y="2.2075555538987226" z="0"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<coordStyle style="cartesian"/>
+	<startPoint exp="F_1"/>
+	<caption val="n"/>
+</element>
+<command name="Vector">
+	<input a0="F_1" a1="J2"/>
+	<output a0="u_1"/>
+</command>
+<element type="vector" label="u_1">
+	<show object="true" label="true" ev="4"/>
+	<condition showObject="b_1"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelOffset x="6" y="-21"/>
+	<labelMode val="3"/>
+	<coords x="1.7012192652923455" y="0.6191931745266315" z="0"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<coordStyle style="cartesian"/>
+	<startPoint exp="F_1"/>
+	<caption val="T"/>
+</element>
+<command name="Vector">
+	<input a0="F_1" a1="I_1"/>
+	<output a0="v_1"/>
+</command>
+<element type="vector" label="v_1">
+	<show object="true" label="true" ev="4"/>
+	<condition showObject="b_1"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelOffset x="8" y="41"/>
+	<labelMode val="3"/>
+	<coords x="0" y="-2.5" z="0"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<coordStyle style="cartesian"/>
+	<startPoint exp="F_1"/>
+	<caption val="m_2g"/>
+</element>
+<element type="boolean" label="b_1">
+	<value val="false"/>
+	<show object="true" label="true"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelOffset x="564" y="15"/>
+	<labelMode val="0"/>
+	<checkbox fixed="true"/>
+	<ggbscript onUpdate="StartAnimation[t,false]&#xa;&#xa;"/>
+	<caption val="Show Free Body Digrams"/>
+</element>
+<command name="If">
+	<input a0="abs((m_1 * 9.8) - ((m_2 * 9.8) * sin(α))) &lt; fk" a1="0" a2="If[(m_1 * 9.8) &gt; ((m_2 * 9.8) * sin(α)), ((m_1 * 9.8) - ((m_2 * 9.8) * sin(α)) - fk) / (m_1 + m_2), ((m_1 * 9.8) - ((m_2 * 9.8) * sin(α)) + fk) / (m_1 + m_2)]"/>
+	<output a0="af"/>
+</command>
+<element type="numeric" label="af">
+	<value val="0.3376440871078525"/>
+	<objColor r="0" g="0" b="0" alpha="0.1"/>
+</element>
+<expression label="F2" exp="(x(F_1) - fk / 39.2, y(F_1))" type="point" />
+<element type="point" label="F2">
+	<show object="false" label="true"/>
+	<objColor r="68" g="68" b="68" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<coords x="1.2763774007969078" y="4.380345838866087" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="F2" a1="α" a2="F_1"/>
+	<output a0="F3"/>
+</command>
+<element type="point" label="F3">
+	<show object="false" label="true"/>
+	<objColor r="68" g="68" b="68" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<coords x="1.3287975200813458" y="4.083056569386063" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="F3" a1="180°" a2="F_1"/>
+	<output a0="F4"/>
+</command>
+<element type="point" label="F4">
+	<show object="false" label="true"/>
+	<objColor r="68" g="68" b="68" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<coords x="2.9623886299664006" y="4.677635108346111" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Vector">
+	<input a0="F_1" a1="F3"/>
+	<output a0="z_1"/>
+</command>
+<element type="vector" label="z_1">
+	<show object="true" label="true" ev="4"/>
+	<condition showObject="a &gt; 0 ∧ b_1 ∧ mu &gt; 0 ∧ α &lt; 90°"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelOffset x="-63" y="-13"/>
+	<labelMode val="3"/>
+	<coords x="-0.8167955549425274" y="-0.2972892694800242" z="0"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<coordStyle style="cartesian"/>
+	<startPoint exp="F_1"/>
+	<caption val="f_k"/>
+</element>
+<command name="Vector">
+	<input a0="F_1" a1="F4"/>
+	<output a0="e_1"/>
+</command>
+<element type="vector" label="e_1">
+	<show object="true" label="true" ev="4"/>
+	<condition showObject="a &lt; 0 ∧ b_1 ∧ mu &gt; 0 ∧ α &lt; 90°"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelOffset x="-2" y="-24"/>
+	<labelMode val="3"/>
+	<coords x="0.8167955549425274" y="0.2972892694800242" z="0"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<coordStyle style="cartesian"/>
+	<startPoint exp="F_1"/>
+	<caption val="f_k"/>
+</element>
+<expression label="P2" exp="(x(F_1) + (m_2 * sin(α) / 4) - tension / 39.2, y(F_1))" type="point" />
+<element type="point" label="P2">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="0" alpha="0.1"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<coords x="1.1902437051061288" y="4.380345838866087" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="P2" a1="α" a2="F_1"/>
+	<output a0="P3"/>
+</command>
+<element type="point" label="P3">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="0" alpha="0.1"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<coords x="1.2478583218397015" y="4.053597110440733" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Vector">
+	<input a0="F_1" a1="P3"/>
+	<output a0="g_1"/>
+</command>
+<element type="vector" label="g_1">
+	<show object="true" label="true" ev="4"/>
+	<condition showObject="a ≟ 0 ∧ m_1 &gt; (m_2 * sin(α)) ∧ b_1"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelOffset x="-47" y="-15"/>
+	<labelMode val="3"/>
+	<coords x="-0.8977347531841717" y="-0.3267487284253541" z="0"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<coordStyle style="cartesian"/>
+	<startPoint exp="F_1"/>
+	<caption val="f_s"/>
+</element>
+<expression label="R2" exp="(x(F_1) + (m_2 * sin(α) / 4) - tension / 39.2, y(F_1))" type="point" />
+<element type="point" label="R2">
+	<show object="false" label="true"/>
+	<objColor r="68" g="68" b="68" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<coords x="1.1902437051061288" y="4.380345838866087" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Rotate">
+	<input a0="R2" a1="α" a2="F_1"/>
+	<output a0="R3"/>
+</command>
+<element type="point" label="R3">
+	<show object="false" label="true"/>
+	<objColor r="68" g="68" b="68" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<coords x="1.2478583218397015" y="4.053597110440733" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Vector">
+	<input a0="F_1" a1="R3"/>
+	<output a0="h_1"/>
+</command>
+<element type="vector" label="h_1">
+	<show object="true" label="true" ev="4"/>
+	<condition showObject="a ≟ 0 ∧ (m_2 * sin(α)) &gt; m_1 ∧ b_1"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelOffset x="5" y="-28"/>
+	<labelMode val="3"/>
+	<coords x="-0.8977347531841717" y="-0.3267487284253541" z="0"/>
+	<lineStyle thickness="2" type="0" typeHidden="1"/>
+	<coordStyle style="cartesian"/>
+	<startPoint exp="F_1"/>
+	<caption val="f_s"/>
+</element>
+<expression label="text8" exp="&quot;Force of Kinetic Friction = &quot; + fk + &quot; N&quot;" />
+<element type="text" label="text8">
+	<show object="true" label="false" ev="8"/>
+	<condition showObject="a ≠ 0 ∧ o"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<startPoint x="7.926912863852822" y="5.758860552924793" z="1"/>
+</element>
+<expression label="fs" exp="abs((m_1 * 9.8) - ((m_2 * 9.8) * sin(α)))" />
+<element type="numeric" label="fs">
+	<value val="39.98202595408446"/>
+	<objColor r="0" g="0" b="0" alpha="0.1"/>
+</element>
+<expression label="text9" exp="&quot;Force of Static Friction = &quot; + fs + &quot; N&quot;" />
+<element type="text" label="text9">
+	<show object="true" label="false" ev="8"/>
+	<condition showObject="o ∧ a ≟ 0"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<startPoint x="7.926912863852824" y="5.742331627304959" z="1"/>
+</element>
+<expression label="text10" exp="&quot;Coefficient of Friction &#xa;between m_2 and Surface&quot;"/>
+<element type="text" label="text10">
+	<show object="true" label="false" ev="8"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<startPoint x="9.067408731621416" y="0.5522489826768551" z="1"/>
+</element>
+<element type="point" label="L_1">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="0.1" speed="1" type="1" playing="false"/>
+	<coords x="4.8" y="7" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<element type="point" label="M_1">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="1" speed="1" type="1" playing="false"/>
+	<coords x="5.8" y="7" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Segment">
+	<input a0="L_1" a1="M_1"/>
+	<output a0="i_1"/>
+</command>
+<element type="segment" label="i_1">
+	<show object="true" label="false"/>
+	<condition showObject="Θ ≟ 90°"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="0" y="1" z="-7"/>
+	<lineStyle thickness="7" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+<element type="point" label="N_1">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="1" speed="1" type="1" playing="false"/>
+	<coords x="6.422780632447866" y="6.486133280197519" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Midpoint">
+	<input a0="i_1"/>
+	<output a0="O_1"/>
+</command>
+<element type="point" label="O_1">
+	<show object="false" label="true"/>
+	<objColor r="68" g="68" b="68" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<coords x="5.3" y="7" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<element type="point" label="P_1">
+	<show object="false" label="true"/>
+	<objColor r="0" g="0" b="255" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<animation step="1" speed="1" type="1" playing="false"/>
+	<coords x="5.3" y="6" z="1"/>
+	<pointSize val="3"/>
+	<pointStyle val="0"/>
+</element>
+<command name="Segment">
+	<input a0="O_1" a1="P_1"/>
+	<output a0="j_1"/>
+</command>
+<element type="segment" label="j_1">
+	<show object="true" label="false"/>
+	<condition showObject="Θ ≟ 90°"/>
+	<objColor r="0" g="0" b="0" alpha="0"/>
+	<layer val="0"/>
+	<labelMode val="0"/>
+	<selectionAllowed val="false"/>
+	<coords x="1" y="0" z="-5.300000000000004"/>
+	<lineStyle thickness="7" type="0" typeHidden="1"/>
+	<outlyingIntersections val="false"/>
+	<keepTypeOnTransform val="true"/>
+</element>
+</construction>
+</geogebra>

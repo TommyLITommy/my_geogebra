@@ -1,0 +1,25 @@
+EM: 电磁场粒子运动.ggb files=['geogebra_thumbnail.png', 'geogebra_javascript.js', 'geogebra_defaults2d.xml', 'geogebra_defaults3d.xml', 'geogebra.xml']
+WORK: 定滑轮受力演示.ggb files=['geogebra_defaults2d.xml', 'geogebra_defaults3d.xml', 'geogebra_javascript.js', 'geogebra.xml', 'geogebra_thumbnail.png']
+duplicate labels (56): ['t', 'true', 'false', 'txt0', 'txt30', 'txt60', 'txt90', 'txt120', 'txt150', 'txt180', 'txt210', 'txt240', 'txt270', 'txt300', 'txt330', 'x_-2_1', 'x_-2_2', 'x_-2_3', 'x_-2_4', 'x_-1_1', 'x_-1_2', 'x_-1_3', 'x_-1_4', 'x_0_1', 'x_0_2', 'x_0_3', 'x_0_4', 'x_1_1', 'x_1_2', 'x_1_3']
+element count O: 1
+element count O1: 1
+element count S: 1
+element count t: 1
+EM has Spline: True
+WORK has Spline: False
+EM has Point: True
+WORK has Point: True
+EM has type="curve": True
+WORK has type="curve": False
+work spline sample:
+none
+em spline sample:
+<command name="Spline">
+	<input a0="{red_0,red_1,red_2,red_3,red_4,red_5,red_6,red_7,red_8,red_9,red_10,red_11,red_12,red_13,red_14,red_15,red_16,red_17,red_18,red_19,red_20,red_21,red_22,red_23,red_24,red_25,red_26,red_27,red_28,red_29,red_30,red_31,red_32,red_33,red_34,red_35,red_36,red_37,red_38,red_39,red_40,red_41,red_42,red_43,red_44,red_45,red_46,red_47,red_48,red_49,red_50,red_51,red_52,red_53,red_54,red_55,red_56,red_57,red_58,red_59,red_60,red_61,red_62,red_63,red_64,red_65,red_66,red_67,red_68,red_69,red_70,red_71,red_72,red_73,red_74,red_75,red_76,red_77,red_78,red_79,red_80,red_81,red_82,red_83,red_84,red_85,red_86,red_87,red_88,red_89,red_90,red_91,red_92,red_93,red_94,red_95,red_96,red_97,red_98,red_99,red_100,red_101,red_102,red_103,red_104}"/>
+	<output a0="path_red"/>
+</co
+em point-on-path:
+<command name="Point">
+	<input a0="path_red" a1="t"/>
+	<output a0="Pt_red"/>
+</command>
